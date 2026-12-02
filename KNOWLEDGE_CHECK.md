@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The Lambda function is book-analyzer-dev. Chalice created this function because the API routes are handled through API Gateway, while book-analyzer-dev-analyze_new_book from Lab 7 is specifically triggered when a new book is uploaded to S3. 
